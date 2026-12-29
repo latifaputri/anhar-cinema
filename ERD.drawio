@@ -1486,7 +1486,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="KyK74YSUKs5hkUh8v8DP" name="Page-3">
-    <mxGraphModel dx="3499" dy="1330" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2009" dy="583" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1508,7 +1508,7 @@
         <mxCell id="Zc3iDTQ_xX-peGHXEzn_-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Memberi Ulasan" vertex="1">
           <mxGeometry height="60" width="170" x="20" y="532" as="geometry" />
         </mxCell>
-        <mxCell id="Zc3iDTQ_xX-peGHXEzn_-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Checkout" vertex="1">
+        <mxCell id="Zc3iDTQ_xX-peGHXEzn_-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
           <mxGeometry height="60" width="170" x="180" y="560" as="geometry" />
         </mxCell>
         <mxCell id="Zc3iDTQ_xX-peGHXEzn_-11" parent="1" style="shape=mermaidUsecaseActor;actorType=normal;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="" vertex="1">
